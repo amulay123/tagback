@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TagBack by WeSafeQR — Lost &amp; found QR for bag brands</title>
+<meta name="description" content="TagBack puts a lost &amp; found QR on every bag you manufacture. Whoever finds a lost bag scans it and calls the owner in one tap, and your brand is on the screen when the bag comes back.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F6F2;color:#0F1722;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#C2410C}a:hover{color:#9A3412}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-0.02em;margin:0}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn-p{background:#FF5A1F;color:#0F1722}.btn-p:hover{background:#FF7A45;color:#0F1722}
+.btn-s{border:1px solid #0F1722;color:#0F1722}.btn-s:hover{background:#0F1722;color:#FFFFFF}
+.nav a{color:#0F1722;text-decoration:none;font-size:15px;font-weight:500}.nav a:hover{color:#C2410C}
+details{border-bottom:1px solid #E3E0D8;padding:20px 0}summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none}
+summary::-webkit-details-marker{display:none}
+input,select,textarea{font:inherit;font-size:15px;padding:12px 14px;border:1px solid #C9C5BB;border-radius:10px;background:#FFFFFF;color:#0F1722}
+
+.span2{grid-column:span 2}
+.show-sm{display:none !important}.full{grid-column:1/-1}
+.mlink{display:block;padding:14px 0;border-bottom:1px solid #E3E0D8;color:#0F1722;text-decoration:none;font-size:17px;font-weight:500}
+@media (max-width:760px){.span2{grid-column:auto}.wrap{padding:0 20px}.hide-sm{display:none !important}.show-sm{display:inline-flex !important}
+.h1{font-size:40px !important}.h2{font-size:30px !important}.sec{padding-top:64px !important;padding-bottom:64px !important}.secb{padding-bottom:64px !important}
+.ct{min-width:0 !important}.ct th,.ct td{padding:12px 8px !important;font-size:13px !important}
+.fgrid{grid-template-columns:1fr !important;padding:20px !important}.cbox{padding:32px 20px !important;border-radius:24px !important}
+.btn{padding:0 16px}.hero{padding:40px 0 48px !important}.proof{font-size:22px !important}}
+</style>
+</head>
+<body>
+<div style="width: 100%; overflow-x: hidden">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(247,246,242,0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #E3E0D8">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0F1722">
+<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h14l8 8v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#FF5A1F"/><circle cx="20.5" cy="11.5" r="2.5" fill="#F7F6F2"/><rect x="8" y="16" width="5" height="5" rx="1" fill="#0F1722"/><rect x="15" y="16" width="5" height="5" rx="1" fill="#0F1722"/><rect x="8" y="22" width="5" height="3" rx="1" fill="#0F1722"/></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em">TagBack</span>
+<span class="hide-sm" style="font-size: 12px; color: #4A5565; padding-left: 10px; border-left: 1px solid #C9C5BB">by WeSafeQR</span>
+</a>
+<nav class="nav hide-sm" aria-label="Main" style="display: flex; gap: 32px">
+<a href="#how">How it works</a><a href="#brands">For brands</a><a href="#formats">Formats</a><a href="#buy">How you buy</a><a href="#faq">FAQ</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px">
+<a class="btn btn-p" href="#contact">Talk to us</a>
+<button id="menu-toggle" class="show-sm" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" style="width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid #C9C5BB; border-radius: 12px; background: #FFFFFF; cursor: pointer; padding: 0">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F1722" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</div>
+<nav id="mobile-menu" aria-label="Mobile" class="wrap" style="padding-bottom: 12px" hidden>
+<a class="mlink" href="#how">How it works</a><a class="mlink" href="#brands">For brands</a><a class="mlink" href="#formats">Formats</a><a class="mlink" href="#buy">How you buy</a><a class="mlink" href="#faq">FAQ</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero" style="padding: 72px 0 56px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 600; color: #0F1722"><span style="width: 8px; height: 8px; border-radius: 50%; background: #FF5A1F"></span>Lost &amp; found QR for luggage and bag brands</span>
+<h1 class="h1" style="font-size: 64px; line-height: 1.02; font-weight: 700">Every bag you make can find its way home.</h1>
+<p style="font-size: 19px; line-height: 1.55; color: #4A5565; max-width: 540px">TagBack puts a lost &amp; found QR on every bag you manufacture. Whoever finds a lost bag scans it and calls the owner in one tap, and your brand is on the screen when the bag comes back.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn btn-p" href="#contact">Get QR codes for your bags</a>
+<a class="btn btn-s" href="#how">See how it works</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; color: #4A5565; padding-top: 8px">
+<span>✓ No app</span><span>✓ No battery</span><span>✓ Works with any phone camera</span><span>✓ Your brand on every scan</span>
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0">
+<img src="images/hero-scan.jpg" width="1536" height="1024" alt="A suitcase with a TagBack QR tag is scanned by a finder's phone, and the owner gets a notification with the location" style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 48px rgba(15,23,34,0.12)">
+</div>
+</div>
+</section>
+
+<!-- PROOF STRIP -->
+<section style="background: #0E1A2B; color: #FFFFFF; padding: 40px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<p class="proof" style="font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600; flex: 1 1 280px; line-height: 1.25">Airlines mishandled <span style="color: #FF7A45">24 million bags</span> in 2025. That's before counting the ones left in trains, cabs, hotels and hostels.</p>
+<p style="font-size: 13px; color: #AEB8C6; flex: 0 1 280px">Source: SITA Baggage IT Insights 2026. Most lost bags are found by someone. TagBack gives that person a way to reach the owner.</p>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec" id="how" style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 680px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C2410C">How it works</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">From your factory to a found bag in four steps.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C2410C">01</span>
+<h3 style="font-size: 21px">You apply the code</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">Download print-ready QR codes and put them on a label, patch, hang tag or card, wherever suits your bag.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C2410C">02</span>
+<h3 style="font-size: 21px">The owner activates</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">Your customer scans, enters the 4-digit PIN and adds their name and number. They agree the number is shown to whoever finds the bag.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #C2410C">03</span>
+<h3 style="font-size: 21px">A finder scans</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">Any phone camera opens a page with your brand and the owner's number. One tap to call or WhatsApp. No app, no sign-up.</p>
+</div>
+<div style="background: #0E1A2B; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; color: #FF7A45">04</span>
+<h3 style="font-size: 21px">The bag goes home</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #C9D2DE">Owner and finder agree the hand-over. Owners with an alert pack also get a geo-tagged alert on every scan.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOR BRANDS: BENTO -->
+<section id="brands" class="secb" style="padding: 0 0 96px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 720px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C2410C">For manufacturers</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">A feature on the box, for the price of a label.</h2>
+<p style="font-size: 18px; line-height: 1.55; color: #4A5565">No electronics, no batteries, no change to your product. Just a reason for customers to pick your bag, and a moment they'll remember you by.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<div class="span2" style="min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 24px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 26px">See your bags in use</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">Your TagBack dashboard shows how many codes have been activated and how many scan alerts they generate, batch by batch. Real proof of use after the sale.</p>
+</div>
+<div aria-hidden="true" style="flex: 1 1 320px; background: #F7F6F2; border: 1px solid #E3E0D8; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; font-size: 12px; color: #4A5565"><span style="font-weight: 600; color: #0F1722">Brand dashboard</span><span>Illustration</span></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<div style="background: #FFFFFF; border-radius: 10px; padding: 12px; font-size: 12px; color: #4A5565">Codes issued<div style="height: 8px; width: 80%; background: #0E1A2B; border-radius: 4px; margin-top: 10px"></div></div>
+<div style="background: #FFFFFF; border-radius: 10px; padding: 12px; font-size: 12px; color: #4A5565">Activated<div style="height: 8px; width: 55%; background: #FF5A1F; border-radius: 4px; margin-top: 10px"></div></div>
+<div style="background: #FFFFFF; border-radius: 10px; padding: 12px; font-size: 12px; color: #4A5565">Scan alerts<div style="height: 8px; width: 30%; background: #2F6FED; border-radius: 4px; margin-top: 10px"></div></div>
+</div>
+<div style="display: flex; align-items: flex-end; gap: 8px; height: 90px; padding: 8px 4px 0; border-top: 1px solid #E3E0D8">
+<div style="flex: 1; height: 30%; background: #FFC4AD; border-radius: 4px 4px 0 0"></div><div style="flex: 1; height: 45%; background: #FFC4AD; border-radius: 4px 4px 0 0"></div><div style="flex: 1; height: 40%; background: #FFC4AD; border-radius: 4px 4px 0 0"></div><div style="flex: 1; height: 62%; background: #FF8A5C; border-radius: 4px 4px 0 0"></div><div style="flex: 1; height: 70%; background: #FF8A5C; border-radius: 4px 4px 0 0"></div><div style="flex: 1; height: 85%; background: #FF5A1F; border-radius: 4px 4px 0 0"></div>
+</div>
+</div>
+</div>
+<div style="background: #0E1A2B; color: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 26px">Your brand at the best moment</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #C9D2DE">The finder page carries your logo. Your customer sees it the moment they get their bag back.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 22px">No change to your factory</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">The code is a print file. It goes on a label or tag your bag already has.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E0D8; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 22px">A reason to choose your range</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5565">A built-in safety feature helps justify a premium or a travel-safe line on a crowded shelf.</p>
+</div>
+<div style="background: #FFE3D6; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="font-size: 22px">Nothing to run, nothing recurring</h3>
+<p style="font-size: 15px; line-height: 1.55; color: #3B2A22">One payment per code. We run the platform, finder pages, owner support and alerts. Owners pay for their own alert packs.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FINDER EXPERIENCE -->
+<section class="sec" style="background: #FFFFFF; border-top: 1px solid #E3E0D8; border-bottom: 1px solid #E3E0D8; padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+<div style="flex: 0 1 340px; margin: 0 auto">
+<div aria-label="Example of the finder page on a phone" role="img" style="width: 300px; margin: 0 auto; background: #0F1722; border-radius: 44px; padding: 12px; box-shadow: 0 30px 60px rgba(15,23,34,0.18)">
+<div style="background: #F7F6F2; border-radius: 34px; padding: 28px 20px; display: flex; flex-direction: column; gap: 16px; min-height: 540px; box-sizing: border-box">
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 700; font-size: 13px; letter-spacing: 0.1em; color: #0F1722">YOUR BRAND</span><span style="font-size: 10px; color: #4A5565">TagBack</span></div>
+<img src="images/luggage-tag.jpg" alt="Photo of the owner's navy suitcase with an orange tag" loading="lazy" style="display: block; width: 100%; height: 140px; object-fit: cover; object-position: center 40%; border-radius: 16px">
+<p style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.15; color: #0F1722">You've found Maya's bag.</p>
+<p style="font-size: 13px; line-height: 1.5; color: #4A5565">Thank you for helping. Please contact the owner to arrange its return.</p>
+<span style="display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 14px; background: #FF5A1F; color: #0F1722; font-weight: 600; font-size: 15px">Call owner</span>
+<span style="display: flex; justify-content: center; align-items: center; min-height: 48px; border-radius: 14px; background: #0F1722; color: #FFFFFF; font-weight: 600; font-size: 15px">WhatsApp owner</span>
+<span style="font-size: 12px; text-align: center; color: #4A5565">Tag ID 482 915 · Share my location with the owner</span>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C2410C">The finder and owner experience</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">Simple enough for any stranger to help.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; gap: 16px"><span style="flex: 0 0 40px; height: 40px; border-radius: 12px; background: #FFE3D6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 20h1M17 20h1M20 17h1"/></svg></span><div><h3 style="font-size: 18px; margin-bottom: 4px">Scan with any phone camera</h3><p style="font-size: 15px; line-height: 1.55; color: #4A5565">No app or account. If the QR is damaged, the printed 6-digit tag ID still works.</p></div></div>
+<div style="display: flex; gap: 16px"><span style="flex: 0 0 40px; height: 40px; border-radius: 12px; background: #FFE3D6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><h3 style="font-size: 18px; margin-bottom: 4px">One tap to call or WhatsApp</h3><p style="font-size: 15px; line-height: 1.55; color: #4A5565">Owners choose to show their number when they activate, and can change it at any time.</p></div></div>
+<div style="display: flex; gap: 16px"><span style="flex: 0 0 40px; height: 40px; border-radius: 12px; background: #FFE3D6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3 style="font-size: 18px; margin-bottom: 4px">Geo-tagged alerts, when owners want them</h3><p style="font-size: 15px; line-height: 1.55; color: #4A5565">Owners can add a low-cost alert pack to get the scan location on WhatsApp, even if the finder never calls.</p></div></div>
+<div style="display: flex; gap: 16px"><span style="flex: 0 0 40px; height: 40px; border-radius: 12px; background: #FFE3D6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="2" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg></span><div><h3 style="font-size: 18px; margin-bottom: 4px">Nothing personal printed on the bag</h3><p style="font-size: 15px; line-height: 1.55; color: #4A5565">The owner's details appear only when someone scans the code.</p></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FORMATS -->
+<section class="sec" id="formats" style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 720px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C2410C">Apply it your way</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">One code. Any surface on your bag.</h2>
+<p style="font-size: 18px; line-height: 1.55; color: #4A5565">You get print-ready files. Put them wherever and however suits your design and your production line.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/lining-label.jpg" alt="QR lining label with ID stitched inside a suitcase" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px"><h3 style="font-size: 18px">Inner lining label</h3><p style="font-size: 14px; line-height: 1.5; color: #4A5565">Printed on the care or brand label inside the bag.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/patch.jpg" alt="QR patch on the front of a navy backpack" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px"><h3 style="font-size: 18px">Patch or badge</h3><p style="font-size: 14px; line-height: 1.5; color: #4A5565">Woven, rubber or metal, on the shell or strap.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/luggage-tag.jpg" alt="Orange QR luggage tag on a navy suitcase handle" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px"><h3 style="font-size: 18px">Hang tag or luggage tag</h3><p style="font-size: 14px; line-height: 1.5; color: #4A5565">On the brand tag that ships with every bag.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/activation-card.jpg" alt="Activation card with QR and ID on a new bag in its box" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px"><h3 style="font-size: 18px">Card in the box</h3><p style="font-size: 14px; line-height: 1.5; color: #4A5565">An activation card with a matching sticker.</p></div>
+<div style="display: flex; flex-direction: column; gap: 14px"><img src="images/stickers.jpg" alt="Sheet of QR stickers next to a navy suitcase" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px"><h3 style="font-size: 18px">Ready-made stickers</h3><p style="font-size: 14px; line-height: 1.5; color: #4A5565">Prefer stickers? We supply them at a small extra cost. <a href="#contact">Contact us</a>.</p></div>
+</div>
+</div>
+</section>
+
+<!-- COMPARISON -->
+<section class="secb" style="padding: 0 0 96px">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 32px">
+<h2 class="h2" style="font-size: 40px; line-height: 1.1; font-weight: 700; max-width: 720px">Why a QR beats a paper tag, and costs a fraction of a tracker.</h2>
+<div style="overflow-x: auto; border: 1px solid #E3E0D8; border-radius: 20px; background: #FFFFFF">
+<table class="ct" style="width: 100%; min-width: 680px; border-collapse: collapse; font-size: 15px">
+<thead><tr style="text-align: left"><th scope="col" style="padding: 18px 24px; color: #4A5565; font-weight: 500"></th><th scope="col" style="padding: 18px 24px; font-weight: 600">Paper name tag</th><th scope="col" style="padding: 18px 24px; font-weight: 600">Bluetooth tracker</th><th scope="col" style="padding: 18px 24px; font-weight: 700; background: #FFE3D6">TagBack</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #E3E0D8"><th scope="row" style="padding: 16px 24px; text-align: left; font-weight: 500; color: #4A5565">Cost per bag</th><td style="padding: 16px 24px">Low</td><td style="padding: 16px 24px">A device per bag</td><td style="padding: 16px 24px; background: #FFF4EE; font-weight: 600">A few cents, built in</td></tr>
+<tr style="border-top: 1px solid #E3E0D8"><th scope="row" style="padding: 16px 24px; text-align: left; font-weight: 500; color: #4A5565">Finder can reach the owner</th><td style="padding: 16px 24px">If still readable</td><td style="padding: 16px 24px">Only if set up for it</td><td style="padding: 16px 24px; background: #FFF4EE; font-weight: 600">One tap to call or WhatsApp</td></tr>
+<tr style="border-top: 1px solid #E3E0D8"><th scope="row" style="padding: 16px 24px; text-align: left; font-weight: 500; color: #4A5565">Personal details on the bag</th><td style="padding: 16px 24px">Yes</td><td style="padding: 16px 24px">No</td><td style="padding: 16px 24px; background: #FFF4EE; font-weight: 600">No, shown only on scan</td></tr>
+<tr style="border-top: 1px solid #E3E0D8"><th scope="row" style="padding: 16px 24px; text-align: left; font-weight: 500; color: #4A5565">Battery or charging</th><td style="padding: 16px 24px">No</td><td style="padding: 16px 24px">Yes</td><td style="padding: 16px 24px; background: #FFF4EE; font-weight: 600">No</td></tr>
+<tr style="border-top: 1px solid #E3E0D8"><th scope="row" style="padding: 16px 24px; text-align: left; font-weight: 500; color: #4A5565">Your brand on it</th><td style="padding: 16px 24px">Rarely</td><td style="padding: 16px 24px">No</td><td style="padding: 16px 24px; background: #FFF4EE; font-weight: 600">On every scan</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- HOW YOU BUY -->
+<section class="sec" id="buy" style="background: #0E1A2B; color: #FFFFFF; padding: 96px 0">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 48px">
+<div style="max-width: 720px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FF7A45">How you buy</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">Order codes. Download. Print. Ship.</h2>
+<p style="font-size: 18px; line-height: 1.55; color: #C9D2DE">Simple volume pricing per code, paid once. No subscription, no hardware, no minimum contract.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="border: 1px solid #2A3A52; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #FF7A45">1</span><h3 style="font-size: 21px">Order your batch</h3><p style="font-size: 15px; line-height: 1.55; color: #C9D2DE">Tell us how many codes you need. The more you order, the less each code costs.</p></div>
+<div style="border: 1px solid #2A3A52; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #FF7A45">2</span><h3 style="font-size: 21px">Download print-ready files</h3><p style="font-size: 15px; line-height: 1.55; color: #C9D2DE">Each QR comes with a unique 6-digit ID and 4-digit PIN, as SVG or PNG with a CSV of every code.</p></div>
+<div style="border: 1px solid #2A3A52; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #FF7A45">3</span><h3 style="font-size: 21px">Apply, ship and track</h3><p style="font-size: 15px; line-height: 1.55; color: #C9D2DE">Print in your own artwork, ship as usual, and watch activations and alerts in your dashboard.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; border-top: 1px solid #2A3A52; padding-top: 32px">
+<p style="font-size: 16px; color: #C9D2DE; flex: 1 1 280px">Co-branded finder pages are included. White-label is available for high-volume brands.</p>
+<a class="btn btn-p" href="#contact">Request volume pricing</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C2410C">FAQ</span>
+<h2 class="h2" style="font-size: 44px; line-height: 1.08; font-weight: 700">Questions brands ask us.</h2>
+</div>
+<div style="flex: 2 1 320px; min-width: 0">
+<details open><summary>Do we need to change our product or factory?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">No. You receive print files and apply the code on any label, patch, tag or card you already produce.</p></details>
+<details><summary>Is there an ongoing fee for us?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">No. You pay once per code. Owners who want geo-tagged scan alerts buy their own alert packs.</p></details>
+<details><summary>Does the finder or owner need an app?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">No. The finder scans with any phone camera. The owner activates and manages the tag in a web browser.</p></details>
+<details><summary>Is the owner's number shown to the finder?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">Yes, with the owner's agreement at activation, so the finder can call straight away. Owners can change their name and number at any time.</p></details>
+<details><summary>What if the QR code gets damaged?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">Every code has a printed 6-digit ID, so a finder can still look the tag up and reach the owner.</p></details>
+<details><summary>Can the finder page carry only our brand?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">Co-branded pages are standard. White-label pages are available for high-volume brands.</p></details>
+<details><summary>Where does TagBack work?</summary><p style="padding-top: 12px; font-size: 15px; line-height: 1.6; color: #4A5565">The finder page opens in any smartphone browser with a data connection, so your bags are covered wherever your customers travel.</p></details>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="secb" style="padding: 0 0 96px">
+<div class="wrap">
+<div class="cbox" style="background: #FF5A1F; border-radius: 32px; padding: 56px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
+<h2 class="h2" style="font-size: 48px; line-height: 1.04; font-weight: 700; color: #0F1722">Put TagBack on your next production run.</h2>
+<p style="font-size: 17px; line-height: 1.55; color: #2A1A12">Tell us about your bags and volumes. We'll send pricing and a sample batch of codes to test on your line.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a class="btn" href="https://wa.me/919975594653?text=Hi%2C%20I%20am%20interested%20in%20TagBack%20for%20our%20bags." target="_blank" rel="noopener" style="background: #0F1722; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c.3 2.6 2.6 5 5.5 5.5l1-1.3 2 .8-.4 1.8c-4.5.4-8.6-3.7-8.4-8.3L10.5 6.6l.9 1.9z"/></svg>Chat on WhatsApp</a>
+<a class="btn" href="mailto:support@wesafeqr.com?subject=TagBack%20enquiry" style="background: #FFFFFF; color: #0F1722"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>support@wesafeqr.com</a>
+</div>
+</div>
+<form class="fgrid" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="flex: 1 1 300px; background: #FFFFFF; border-radius: 24px; padding: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<input type="hidden" name="form-name" value="contact">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Full name<input type="text" name="name" autocomplete="name"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Company<input type="text" name="company" autocomplete="organization"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Work email<input type="email" name="email" autocomplete="email"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Country<input type="text" name="country" autocomplete="country-name"></label>
+<label class="full" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Bags made per year<select name="volume"><option>Under 10,000</option><option>10,000 – 50,000</option><option>50,000 – 100,000</option><option>Over 100,000</option></select></label>
+<label class="full" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Anything we should know?<textarea name="message" rows="3"></textarea></label>
+<button class="full" type="submit" style="min-height: 52px; border: 0; border-radius: 999px; background: #0F1722; color: #FFFFFF; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Request pricing and samples</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="border-top: 1px solid #E3E0D8; padding: 40px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; font-size: 14px; color: #4A5565">
+<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #0F1722">TagBack <span style="font-weight: 500; font-size: 13px; color: #4A5565">by WeSafeQR</span></span><span>Dreamworks Alliance Pvt Ltd, Pune, India</span><span style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 4px"><a href="mailto:support@wesafeqr.com" style="color: #0F1722">support@wesafeqr.com</a><a href="https://wa.me/919975594653?text=Hi%2C%20I%20am%20interested%20in%20TagBack%20for%20our%20bags." target="_blank" rel="noopener" style="color: #0F1722">WhatsApp us</a></span></div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center"><a href="#how" style="color: #4A5565">How it works</a><a href="#faq" style="color: #4A5565">FAQ</a><a href="#contact" style="color: #4A5565">Contact</a><a href="#top" style="color: #4A5565">Privacy</a><a href="#top" style="color: #4A5565">Terms</a></nav>
+<span>© 2026 WeSafeQR. All rights reserved.</span>
+</div>
+</footer>
+<a href="https://wa.me/919975594653?text=Hi%2C%20I%20am%20interested%20in%20TagBack%20for%20our%20bags." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" style="position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 56px; height: 56px; border-radius: 50%; background: #25D366; color: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(15,23,34,0.25)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c.3 2.6 2.6 5 5.5 5.5l1-1.3 2 .8-.4 1.8c-4.5.4-8.6-3.7-8.4-8.3L10.5 6.6l.9 1.9z"/></svg></a>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('menu-toggle');
+  var menu = document.getElementById('mobile-menu');
+  function setOpen(open) {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  btn.addEventListener('click', function () { setOpen(menu.hidden); });
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setOpen(false);
+  });
+})();
+</script>
+</body>
+</html>
